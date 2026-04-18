@@ -1,6 +1,6 @@
 # PalletLabel Vision (C#)
 
-A complete **C# / .NET 8** computer vision project for detecting pallet or box labels in images, rectifying the label region, running OCR, and exporting results to CSV with annotated output images.
+A computer vision project for detecting pallet or box labels in images, rectifying the label region, running OCR, and exporting results to CSV with annotated output images.
 
 ## What it does
 

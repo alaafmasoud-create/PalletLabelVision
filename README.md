@@ -1,6 +1,6 @@
 # PalletLabel Vision (C#)
 
-A computer vision project for detecting pallet or box labels in images, rectifying the label region, running OCR, and exporting results to CSV with annotated output images.
+it built for detecting pallet or box labels in images, rectifying the label region, running OCR, and exporting results to CSV with annotated output images.
 
 ## What it does
 
@@ -56,39 +56,6 @@ This repository uses:
 - `Tesseract` (.NET wrapper)
 - `eng.traineddata` downloaded via the included PowerShell script
 
-## Quick start
-
-### 1) Download tessdata
-
-Run this in PowerShell from the repository root:
-
-```powershell
-.\scripts\download_tessdata.ps1
-```
-
-### 2) Add input images
-
-Place your `.jpg`, `.jpeg`, `.png`, `.bmp`, `.tif`, or `.tiff` files in:
-
-```text
-samples/input
-```
-
-### 3) Run
-
-From the project folder:
-
-```powershell
-cd .\src\PalletLabelVision
-dotnet restore
-dotnet run -- --input ..\..\samples\input --output ..\..\outputs --tessdata ..\..\tessdata --lang eng --debug true
-```
-
-Or use the helper script from repo root:
-
-```powershell
-.\scripts\run-example.ps1
-```
 
 ## Command-line arguments
 
@@ -126,7 +93,7 @@ Usually means:
 - `--tessdata` path is wrong,
 - required native runtime prerequisites are missing.
 
-### `Unable to load DLL 'OpenCvSharpExtern'`
+### Unable to load DLL 'OpenCvSharpExtern'`
 Restore packages again and ensure the app is running on Windows.
 
 ### No label found
@@ -136,14 +103,6 @@ Try:
 - improving contrast,
 - adjusting `MinContourAreaRatio` in `config/appsettings.json`.
 
-## Suggested GitHub extras
-
-To make the repo look more polished after you test it locally:
-
-- Add real sample images and before/after screenshots.
-- Add a GIF showing the pipeline.
-- Add a `docs/` folder with architecture diagrams.
-- Add a future roadmap section.
 
 ## Author credit
 
